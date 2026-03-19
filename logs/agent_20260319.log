@@ -1,0 +1,237 @@
+2026-03-19 17:12:22,867 - agent - INFO - middleware.py:59 - --------------------
+2026-03-19 17:12:22,867 - agent - INFO - middleware.py:60 - 本次聊天信息：
+2026-03-19 17:12:22,867 - agent - INFO - middleware.py:62 - human: 请生成我的使用报告，并告诉我
+2026-03-19 17:12:22,868 - agent - INFO - middleware.py:63 - --------------------
+2026-03-19 17:12:25,357 - agent - INFO - middleware.py:32 - ********************
+2026-03-19 17:12:25,358 - agent - INFO - middleware.py:32 - ********************
+2026-03-19 17:12:25,365 - agent - INFO - middleware.py:34 - ********************
+2026-03-19 17:12:25,370 - agent - INFO - middleware.py:34 - ********************
+2026-03-19 17:12:25,371 - agent - INFO - middleware.py:59 - --------------------
+2026-03-19 17:12:25,371 - agent - INFO - middleware.py:60 - 本次聊天信息：
+2026-03-19 17:12:25,371 - agent - INFO - middleware.py:62 - human: 请生成我的使用报告，并告诉我
+2026-03-19 17:12:25,372 - agent - INFO - middleware.py:62 - ai: 我需要为您生成使用报告。为此，我需要获取您的用户ID和当前月份，然后查询您的使用记录。
+
+
+2026-03-19 17:12:25,372 - agent - INFO - middleware.py:62 - tool: 1007
+2026-03-19 17:12:25,372 - agent - INFO - middleware.py:62 - tool: 2025-01
+2026-03-19 17:12:25,372 - agent - INFO - middleware.py:63 - --------------------
+2026-03-19 17:12:28,401 - agent - INFO - middleware.py:32 - ********************
+2026-03-19 17:12:28,405 - agent - INFO - middleware.py:34 - ********************
+2026-03-19 17:12:28,407 - agent - INFO - middleware.py:59 - --------------------
+2026-03-19 17:12:28,408 - agent - INFO - middleware.py:60 - 本次聊天信息：
+2026-03-19 17:12:28,408 - agent - INFO - middleware.py:62 - human: 请生成我的使用报告，并告诉我
+2026-03-19 17:12:28,408 - agent - INFO - middleware.py:62 - ai: 我需要为您生成使用报告。为此，我需要获取您的用户ID和当前月份，然后查询您的使用记录。
+
+
+2026-03-19 17:12:28,408 - agent - INFO - middleware.py:62 - tool: 1007
+2026-03-19 17:12:28,408 - agent - INFO - middleware.py:62 - tool: 2025-01
+2026-03-19 17:12:28,408 - agent - INFO - middleware.py:62 - ai: 现在我有了您的用户ID(1007)和当前月份(2025-01)，让我查询您的使用记录。
+
+
+2026-03-19 17:12:28,408 - agent - INFO - middleware.py:62 - tool: {"特征": "55㎡一居 | 独居 | 复合地板", "效率": "覆盖率:90%\\n日均清扫:35㎡\\n沿边清扫无死角", "耗材": "滤网寿命:剩余80天\\n尘盒清理:每5天", "对比": "清洁效率优于70%小户型用户"}
+2026-03-19 17:12:28,408 - agent - INFO - middleware.py:63 - --------------------
+2026-03-19 17:21:55,488 - agent - INFO - middleware.py:59 - --------------------
+2026-03-19 17:21:55,488 - agent - INFO - middleware.py:60 - 本次聊天信息：
+2026-03-19 17:21:55,488 - agent - INFO - middleware.py:62 - human: 我需要怎么使用扫地机器人
+2026-03-19 17:21:55,489 - agent - INFO - middleware.py:63 - --------------------
+2026-03-19 17:21:57,360 - agent - INFO - middleware.py:32 - ********************
+2026-03-19 17:21:57,368 - agent - INFO - middleware.py:34 - ********************
+2026-03-19 17:25:32,359 - agent - INFO - middleware.py:59 - --------------------
+2026-03-19 17:25:32,359 - agent - INFO - middleware.py:60 - 本次聊天信息：
+2026-03-19 17:25:32,360 - agent - INFO - middleware.py:62 - human: 我需要怎么使用扫地机器人
+2026-03-19 17:25:32,360 - agent - INFO - middleware.py:63 - --------------------
+2026-03-19 17:25:33,962 - agent - INFO - middleware.py:32 - ********************
+2026-03-19 17:25:33,969 - agent - INFO - middleware.py:34 - ********************
+2026-03-19 17:25:39,099 - agent - INFO - middleware.py:59 - --------------------
+2026-03-19 17:25:39,099 - agent - INFO - middleware.py:60 - 本次聊天信息：
+2026-03-19 17:25:39,099 - agent - INFO - middleware.py:62 - human: 我需要怎么使用扫地机器人
+2026-03-19 17:25:39,099 - agent - INFO - middleware.py:62 - ai: 
+2026-03-19 17:25:39,099 - agent - INFO - middleware.py:62 - tool: 扫地机器人使用方法包括：根据家庭场景选择合适模式，如宠物家庭开启“宠物模式”并更换防缠绕主刷和高密度滤网；大户型采用“分区清扫”并设置“断点续扫”；木地板调小水箱出水量或使用干拖模式；瓷砖地面使用吸水性好的拖布并低速拖地；有儿童家庭设置禁区并避免玩具阻碍；小户型可开启“一键清扫”或“迷你清扫”模式并设置定时清扫；清理猫砂狗砂时调至大吸力模式，及时清理尘盒。
+2026-03-19 17:25:39,099 - agent - INFO - middleware.py:63 - --------------------
+2026-03-19 19:53:41,494 - agent - ERROR - vector_store.py:120 - [加载知识库]d:\work\code\ai\agent\data\扫地机器人100问.pdf加载失败：VectorStoreService.get_file_documents() takes 1 positional argument but 2 were given
+Traceback (most recent call last):
+  File "d:\work\code\ai\agent\rag\vector_store.py", line 99, in load_document
+    documents: list[Document] = self.get_file_documents(path)
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: VectorStoreService.get_file_documents() takes 1 positional argument but 2 were given
+2026-03-19 19:53:41,495 - agent - ERROR - vector_store.py:120 - [加载知识库]d:\work\code\ai\agent\data\扫地机器人100问2.txt加载失败：VectorStoreService.get_file_documents() takes 1 positional argument but 2 were given
+Traceback (most recent call last):
+  File "d:\work\code\ai\agent\rag\vector_store.py", line 99, in load_document
+    documents: list[Document] = self.get_file_documents(path)
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: VectorStoreService.get_file_documents() takes 1 positional argument but 2 were given
+2026-03-19 19:53:41,496 - agent - ERROR - vector_store.py:120 - [加载知识库]d:\work\code\ai\agent\data\扫拖一体机器人100问.txt加载失败：VectorStoreService.get_file_documents() takes 1 positional argument but 2 were given
+Traceback (most recent call last):
+  File "d:\work\code\ai\agent\rag\vector_store.py", line 99, in load_document
+    documents: list[Document] = self.get_file_documents(path)
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: VectorStoreService.get_file_documents() takes 1 positional argument but 2 were given
+2026-03-19 19:53:41,498 - agent - ERROR - vector_store.py:120 - [加载知识库]d:\work\code\ai\agent\data\故障排除.txt加载失败：VectorStoreService.get_file_documents() takes 1 positional argument but 2 were given
+Traceback (most recent call last):
+  File "d:\work\code\ai\agent\rag\vector_store.py", line 99, in load_document
+    documents: list[Document] = self.get_file_documents(path)
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: VectorStoreService.get_file_documents() takes 1 positional argument but 2 were given
+2026-03-19 19:53:41,498 - agent - ERROR - vector_store.py:120 - [加载知识库]d:\work\code\ai\agent\data\维护保养.txt加载失败：VectorStoreService.get_file_documents() takes 1 positional argument but 2 were given
+Traceback (most recent call last):
+  File "d:\work\code\ai\agent\rag\vector_store.py", line 99, in load_document
+    documents: list[Document] = self.get_file_documents(path)
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: VectorStoreService.get_file_documents() takes 1 positional argument but 2 were given
+2026-03-19 19:53:41,500 - agent - ERROR - vector_store.py:120 - [加载知识库]d:\work\code\ai\agent\data\选购指南.txt加载失败：VectorStoreService.get_file_documents() takes 1 positional argument but 2 were given
+Traceback (most recent call last):
+  File "d:\work\code\ai\agent\rag\vector_store.py", line 99, in load_document
+    documents: list[Document] = self.get_file_documents(path)
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: VectorStoreService.get_file_documents() takes 1 positional argument but 2 were given
+2026-03-19 19:53:41,519 - agent - INFO - middleware.py:59 - --------------------
+2026-03-19 19:53:41,519 - agent - INFO - middleware.py:60 - 本次聊天信息：
+2026-03-19 19:53:41,520 - agent - INFO - middleware.py:62 - human: 我需要怎么使用扫地机器人
+2026-03-19 19:53:41,520 - agent - INFO - middleware.py:63 - --------------------
+2026-03-19 19:53:43,475 - agent - INFO - middleware.py:32 - ********************
+2026-03-19 19:53:43,482 - agent - INFO - middleware.py:34 - ********************
+2026-03-19 19:53:48,459 - agent - INFO - middleware.py:59 - --------------------
+2026-03-19 19:53:48,461 - agent - INFO - middleware.py:60 - 本次聊天信息：
+2026-03-19 19:53:48,461 - agent - INFO - middleware.py:62 - human: 我需要怎么使用扫地机器人
+2026-03-19 19:53:48,461 - agent - INFO - middleware.py:62 - ai: 
+2026-03-19 19:53:48,461 - agent - INFO - middleware.py:62 - tool: 扫地机器人使用方法包括：根据家庭场景选择合适模式，如宠物家庭开启“宠物模式”并更换防缠绕主刷和高密度滤网；大户型采用“分区清扫”并设置“断点续扫”；木地板调小水箱出水量或使用干拖模式；瓷砖地面使用吸水性好的拖布并低速拖地；有儿童家庭设置禁区并避免接触充电设备；小户型可开启“一键清扫”或“迷你清扫”模式并定时清扫。使用后应及时清理尘盒、滚刷及地面水渍，定期检查耗材。
+2026-03-19 19:53:48,461 - agent - INFO - middleware.py:63 - --------------------
+2026-03-19 19:56:46,766 - agent - INFO - vector_store.py:117 - [加载知识库]d:\work\code\ai\agent\data\扫地机器人100问.pdf 内容加载成功
+2026-03-19 19:56:48,289 - agent - INFO - vector_store.py:117 - [加载知识库]d:\work\code\ai\agent\data\扫地机器人100问2.txt 内容加载成功
+2026-03-19 19:56:50,476 - agent - INFO - vector_store.py:117 - [加载知识库]d:\work\code\ai\agent\data\扫拖一体机器人100问.txt 内容加载成功
+2026-03-19 19:56:53,671 - agent - INFO - vector_store.py:117 - [加载知识库]d:\work\code\ai\agent\data\故障排除.txt 内容加载成功
+2026-03-19 19:56:56,064 - agent - INFO - vector_store.py:117 - [加载知识库]d:\work\code\ai\agent\data\维护保养.txt 内容加载成功
+2026-03-19 19:56:59,394 - agent - INFO - vector_store.py:117 - [加载知识库]d:\work\code\ai\agent\data\选购指南.txt 内容加载成功
+2026-03-19 19:56:59,412 - agent - INFO - middleware.py:59 - --------------------
+2026-03-19 19:56:59,412 - agent - INFO - middleware.py:60 - 本次聊天信息：
+2026-03-19 19:56:59,412 - agent - INFO - middleware.py:62 - human: 我需要怎么使用扫地机器人
+2026-03-19 19:56:59,412 - agent - INFO - middleware.py:63 - --------------------
+2026-03-19 19:57:03,798 - agent - INFO - middleware.py:32 - ********************
+2026-03-19 19:57:03,805 - agent - INFO - middleware.py:34 - ********************
+2026-03-19 19:57:11,247 - agent - INFO - middleware.py:59 - --------------------
+2026-03-19 19:57:11,247 - agent - INFO - middleware.py:60 - 本次聊天信息：
+2026-03-19 19:57:11,247 - agent - INFO - middleware.py:62 - human: 我需要怎么使用扫地机器人
+2026-03-19 19:57:11,248 - agent - INFO - middleware.py:62 - ai: 
+2026-03-19 19:57:11,248 - agent - INFO - middleware.py:62 - tool: 扫地机器人使用方法包括：根据家庭场景选择合适模式，如宠物家庭开启“宠物模式”并更换防缠绕主刷和高密度滤网；大户型采用“分区清扫”并设置“断点续扫”；木地板使用干拖模式并调小水箱出水量；瓷砖地面使用吸水性好的拖布、调小出水量并低速拖地；有儿童家庭设置禁区、避免碰撞玩具并将机器人置于儿童接触不到处充电；小户型或租房可开启“一键清扫”或“迷你清扫”模式，并设置定时清扫。使用后应及时清理尘盒、滚刷和水渍，定期检查耗材。
+2026-03-19 19:57:11,248 - agent - INFO - middleware.py:63 - --------------------
+2026-03-19 20:00:13,302 - agent - INFO - vector_store.py:117 - [加载知识库]d:\work\code\ai\agent\data\扫地机器人100问.pdf 内容加载成功
+2026-03-19 20:00:14,830 - agent - INFO - vector_store.py:117 - [加载知识库]d:\work\code\ai\agent\data\扫地机器人100问2.txt 内容加载成功
+2026-03-19 20:00:16,525 - agent - INFO - vector_store.py:117 - [加载知识库]d:\work\code\ai\agent\data\扫拖一体机器人100问.txt 内容加载成功
+2026-03-19 20:00:19,177 - agent - INFO - vector_store.py:117 - [加载知识库]d:\work\code\ai\agent\data\故障排除.txt 内容加载成功
+2026-03-19 20:00:21,947 - agent - INFO - vector_store.py:117 - [加载知识库]d:\work\code\ai\agent\data\维护保养.txt 内容加载成功
+2026-03-19 20:00:23,572 - agent - INFO - vector_store.py:117 - [加载知识库]d:\work\code\ai\agent\data\选购指南.txt 内容加载成功
+2026-03-19 20:00:23,598 - agent - INFO - middleware.py:59 - --------------------
+2026-03-19 20:00:23,598 - agent - INFO - middleware.py:60 - [本次聊天信息]
+2026-03-19 20:00:23,598 - agent - INFO - middleware.py:62 - human: 我需要怎么使用扫地机器人
+2026-03-19 20:00:23,598 - agent - INFO - middleware.py:63 - --------------------
+2026-03-19 20:00:25,530 - agent - INFO - middleware.py:32 - ********************
+2026-03-19 20:00:25,531 - agent - INFO - middleware.py:33 - [调用工具]rag_summarize
+2026-03-19 20:00:25,531 - agent - INFO - middleware.py:34 - ********************
+2026-03-19 20:00:31,079 - agent - INFO - middleware.py:59 - --------------------
+2026-03-19 20:00:31,079 - agent - INFO - middleware.py:60 - [本次聊天信息]
+2026-03-19 20:00:31,079 - agent - INFO - middleware.py:62 - human: 我需要怎么使用扫地机器人
+2026-03-19 20:00:31,079 - agent - INFO - middleware.py:62 - ai: 
+2026-03-19 20:00:31,079 - agent - INFO - middleware.py:62 - tool: 扫地机器人使用方法包括：根据家庭场景选择合适模式，如宠物家庭开启“宠物模式”并更换防缠绕主刷和高密度滤网；大户型采用“分区清扫”并设置“断点续扫”；木地板调小水箱出水量或使用干拖模式；瓷砖地面使用吸水性好的拖布并低速拖地；有儿童家庭设置禁区并避免玩具干扰；小户型可开启“一键清扫”或“迷你清扫”模式并定时清扫；清理宠物砂时调至大吸力模式，避免大颗粒卡入滚刷，并及时清理尘盒。
+2026-03-19 20:00:31,080 - agent - INFO - middleware.py:63 - --------------------
+2026-03-19 20:06:07,117 - agent - INFO - vector_store.py:117 - [加载知识库]d:\work\code\ai\agent\data\扫地机器人100问.pdf 内容加载成功
+2026-03-19 20:06:08,506 - agent - INFO - vector_store.py:117 - [加载知识库]d:\work\code\ai\agent\data\扫地机器人100问2.txt 内容加载成功
+2026-03-19 20:06:10,847 - agent - INFO - vector_store.py:117 - [加载知识库]d:\work\code\ai\agent\data\扫拖一体机器人100问.txt 内容加载成功
+2026-03-19 20:06:13,792 - agent - INFO - vector_store.py:117 - [加载知识库]d:\work\code\ai\agent\data\故障排除.txt 内容加载成功
+2026-03-19 20:06:16,405 - agent - INFO - vector_store.py:117 - [加载知识库]d:\work\code\ai\agent\data\维护保养.txt 内容加载成功
+2026-03-19 20:06:18,145 - agent - INFO - vector_store.py:117 - [加载知识库]d:\work\code\ai\agent\data\选购指南.txt 内容加载成功
+2026-03-19 20:06:18,165 - agent - INFO - middleware.py:59 - --------------------
+2026-03-19 20:06:18,165 - agent - INFO - middleware.py:60 - [本次聊天信息]
+2026-03-19 20:06:18,165 - agent - INFO - middleware.py:62 - human: 我需要怎么使用扫地机器人
+2026-03-19 20:06:18,165 - agent - INFO - middleware.py:63 - --------------------
+2026-03-19 20:06:19,694 - agent - INFO - middleware.py:32 - ********************
+2026-03-19 20:06:19,694 - agent - INFO - middleware.py:33 - [调用工具]rag_summarize
+2026-03-19 20:06:19,694 - agent - INFO - middleware.py:34 - ********************
+2026-03-19 20:06:26,942 - agent - INFO - middleware.py:59 - --------------------
+2026-03-19 20:06:26,942 - agent - INFO - middleware.py:60 - [本次聊天信息]
+2026-03-19 20:06:26,944 - agent - INFO - middleware.py:62 - human: 我需要怎么使用扫地机器人
+2026-03-19 20:06:26,944 - agent - INFO - middleware.py:62 - ai: 
+2026-03-19 20:06:26,944 - agent - INFO - middleware.py:62 - tool: 扫地机器人使用方法包括：根据家庭场景选择合适模式，如宠物家庭开启“宠物模式”并更换防缠绕主刷和高密度滤网；大户型采用“分区清扫”并设置“断点续扫”；木地板调小水箱出水量或使用干拖模式；瓷砖地面使用吸水性好的拖布并低速拖地；有儿童家庭设置禁区并避免机器人接触玩具；小户型可开启“一键清扫”或“迷你清扫”模式并设置定时清扫；清理猫砂狗砂时调至大吸力模式，及时清理尘盒。
+2026-03-19 20:06:26,944 - agent - INFO - middleware.py:63 - --------------------
+2026-03-19 20:10:16,241 - agent - INFO - vector_store.py:118 - [加载知识库]d:\work\code\ai\agent\data\扫地机器人100问.pdf 内容加载成功
+2026-03-19 20:10:18,590 - agent - INFO - vector_store.py:118 - [加载知识库]d:\work\code\ai\agent\data\扫地机器人100问2.txt 内容加载成功
+2026-03-19 20:10:39,737 - agent - INFO - vector_store.py:118 - [加载知识库]d:\work\code\ai\agent\data\扫地机器人100问.pdf 内容加载成功
+2026-03-19 20:10:41,270 - agent - INFO - vector_store.py:118 - [加载知识库]d:\work\code\ai\agent\data\扫地机器人100问2.txt 内容加载成功
+2026-03-19 20:11:41,397 - agent - INFO - vector_store.py:114 - [加载知识库]d:\work\code\ai\agent\data\扫地机器人100问.pdf 内容加载成功
+2026-03-19 20:11:42,807 - agent - INFO - vector_store.py:114 - [加载知识库]d:\work\code\ai\agent\data\扫地机器人100问2.txt 内容加载成功
+2026-03-19 20:13:58,256 - agent - INFO - vector_store.py:114 - [加载知识库]d:\work\code\ai\agent\data\扫地机器人100问.pdf 内容加载成功
+2026-03-19 20:14:26,462 - agent - INFO - vector_store.py:114 - [加载知识库]d:\work\code\ai\agent\data\扫地机器人100问.pdf 内容加载成功
+2026-03-19 20:14:28,400 - agent - INFO - vector_store.py:114 - [加载知识库]d:\work\code\ai\agent\data\扫地机器人100问2.txt 内容加载成功
+2026-03-19 20:14:30,490 - agent - INFO - vector_store.py:114 - [加载知识库]d:\work\code\ai\agent\data\扫拖一体机器人100问.txt 内容加载成功
+2026-03-19 20:18:37,652 - agent - INFO - vector_store.py:113 - [加载知识库]d:\work\code\ai\agent\data\扫地机器人100问.pdf 内容加载成功
+2026-03-19 20:18:39,558 - agent - INFO - vector_store.py:113 - [加载知识库]d:\work\code\ai\agent\data\扫地机器人100问2.txt 内容加载成功
+2026-03-19 20:18:41,499 - agent - INFO - vector_store.py:113 - [加载知识库]d:\work\code\ai\agent\data\扫拖一体机器人100问.txt 内容加载成功
+2026-03-19 20:20:00,895 - agent - INFO - vector_store.py:113 - [加载知识库]d:\work\code\ai\agent\data\扫地机器人100问.pdf 内容加载成功
+2026-03-19 20:20:02,577 - agent - INFO - vector_store.py:113 - [加载知识库]d:\work\code\ai\agent\data\扫地机器人100问2.txt 内容加载成功
+2026-03-19 20:20:04,185 - agent - INFO - vector_store.py:113 - [加载知识库]d:\work\code\ai\agent\data\扫拖一体机器人100问.txt 内容加载成功
+2026-03-19 20:20:06,669 - agent - INFO - vector_store.py:113 - [加载知识库]d:\work\code\ai\agent\data\故障排除.txt 内容加载成功
+2026-03-19 20:20:08,574 - agent - INFO - vector_store.py:113 - [加载知识库]d:\work\code\ai\agent\data\维护保养.txt 内容加载成功
+2026-03-19 20:20:10,314 - agent - INFO - vector_store.py:113 - [加载知识库]d:\work\code\ai\agent\data\选购指南.txt 内容加载成功
+2026-03-19 20:20:10,332 - agent - INFO - middleware.py:59 - --------------------
+2026-03-19 20:20:10,333 - agent - INFO - middleware.py:60 - [本次聊天信息]
+2026-03-19 20:20:10,333 - agent - INFO - middleware.py:62 - human: 我需要怎么使用扫地机器人
+2026-03-19 20:20:10,333 - agent - INFO - middleware.py:63 - --------------------
+2026-03-19 20:20:14,696 - agent - INFO - middleware.py:32 - ********************
+2026-03-19 20:20:14,696 - agent - INFO - middleware.py:33 - [调用工具]rag_summarize
+2026-03-19 20:20:14,697 - agent - INFO - middleware.py:34 - ********************
+2026-03-19 20:20:19,693 - agent - INFO - middleware.py:59 - --------------------
+2026-03-19 20:20:19,693 - agent - INFO - middleware.py:60 - [本次聊天信息]
+2026-03-19 20:20:19,693 - agent - INFO - middleware.py:62 - human: 我需要怎么使用扫地机器人
+2026-03-19 20:20:19,693 - agent - INFO - middleware.py:62 - ai: 
+2026-03-19 20:20:19,693 - agent - INFO - middleware.py:62 - tool: 扫地机器人使用方法包括：根据家庭场景选择合适模式，如宠物家庭开启“宠物模式”并更换防缠绕主刷和高密度滤网；大户型采用“分区清扫”并设置“断点续扫”；木地板调小水箱出水量或使用干拖模式；瓷砖地面使用吸水性好的拖布并低速拖地；有儿童家庭设置禁区并避免玩具干扰；小户型可开启“一键清扫”或“迷你清扫”模式并定时清扫；清理猫砂狗砂时调至大吸力模式，及时清理尘盒。
+2026-03-19 20:20:19,693 - agent - INFO - middleware.py:63 - --------------------
+2026-03-19 20:20:41,603 - agent - INFO - vector_store.py:113 - [加载知识库]d:\work\code\ai\agent\data\扫地机器人100问.pdf 内容加载成功
+2026-03-19 20:20:43,254 - agent - INFO - vector_store.py:113 - [加载知识库]d:\work\code\ai\agent\data\扫地机器人100问2.txt 内容加载成功
+2026-03-19 20:20:46,065 - agent - INFO - vector_store.py:113 - [加载知识库]d:\work\code\ai\agent\data\扫拖一体机器人100问.txt 内容加载成功
+2026-03-19 20:20:49,381 - agent - INFO - vector_store.py:113 - [加载知识库]d:\work\code\ai\agent\data\故障排除.txt 内容加载成功
+2026-03-19 20:20:51,546 - agent - INFO - vector_store.py:113 - [加载知识库]d:\work\code\ai\agent\data\维护保养.txt 内容加载成功
+2026-03-19 20:20:54,348 - agent - INFO - vector_store.py:113 - [加载知识库]d:\work\code\ai\agent\data\选购指南.txt 内容加载成功
+2026-03-19 20:20:54,366 - agent - INFO - middleware.py:59 - --------------------
+2026-03-19 20:20:54,367 - agent - INFO - middleware.py:60 - [本次聊天信息]
+2026-03-19 20:20:54,367 - agent - INFO - middleware.py:62 - human: 我需要怎么使用扫地机器人
+2026-03-19 20:20:54,367 - agent - INFO - middleware.py:63 - --------------------
+2026-03-19 20:20:57,962 - agent - INFO - middleware.py:32 - ********************
+2026-03-19 20:20:57,962 - agent - INFO - middleware.py:33 - [调用工具]rag_summarize
+2026-03-19 20:20:57,962 - agent - INFO - middleware.py:34 - ********************
+2026-03-19 20:21:02,880 - agent - INFO - middleware.py:59 - --------------------
+2026-03-19 20:21:02,880 - agent - INFO - middleware.py:60 - [本次聊天信息]
+2026-03-19 20:21:02,880 - agent - INFO - middleware.py:62 - human: 我需要怎么使用扫地机器人
+2026-03-19 20:21:02,880 - agent - INFO - middleware.py:62 - ai: 
+2026-03-19 20:21:02,880 - agent - INFO - middleware.py:62 - tool: 扫地机器人使用方法包括：根据家庭场景选择合适模式，如宠物家庭开启“宠物模式”并更换防缠绕主刷和高密度滤网；大户型采用“分区清扫”并设置“断点续扫”；木地板调小水箱出水量或使用干拖模式；瓷砖地面使用吸水性好的拖布并低速拖地；有儿童家庭设置禁区并避免玩具干扰；小户型可开启“一键清扫”或“迷你清扫”模式并定时清扫。使用后应及时清理尘盒、滚刷和水渍，定期检查耗材。
+2026-03-19 20:21:02,880 - agent - INFO - middleware.py:63 - --------------------
+2026-03-19 20:21:19,614 - agent - INFO - vector_store.py:113 - [加载知识库]d:\work\code\ai\agent\data\扫地机器人100问.pdf 内容加载成功
+2026-03-19 20:21:21,509 - agent - INFO - vector_store.py:113 - [加载知识库]d:\work\code\ai\agent\data\扫地机器人100问2.txt 内容加载成功
+2026-03-19 20:21:23,301 - agent - INFO - vector_store.py:113 - [加载知识库]d:\work\code\ai\agent\data\扫拖一体机器人100问.txt 内容加载成功
+2026-03-19 20:21:26,393 - agent - INFO - vector_store.py:113 - [加载知识库]d:\work\code\ai\agent\data\故障排除.txt 内容加载成功
+2026-03-19 20:21:28,327 - agent - INFO - vector_store.py:113 - [加载知识库]d:\work\code\ai\agent\data\维护保养.txt 内容加载成功
+2026-03-19 20:21:30,237 - agent - INFO - vector_store.py:113 - [加载知识库]d:\work\code\ai\agent\data\选购指南.txt 内容加载成功
+2026-03-19 20:21:30,254 - agent - INFO - middleware.py:59 - --------------------
+2026-03-19 20:21:30,255 - agent - INFO - middleware.py:60 - [本次聊天信息]
+2026-03-19 20:21:30,255 - agent - INFO - middleware.py:62 - human: 我需要怎么使用扫地机器人
+2026-03-19 20:21:30,255 - agent - INFO - middleware.py:63 - --------------------
+2026-03-19 20:21:34,668 - agent - INFO - middleware.py:32 - ********************
+2026-03-19 20:21:34,668 - agent - INFO - middleware.py:33 - [调用工具]rag_summarize
+2026-03-19 20:21:34,669 - agent - INFO - middleware.py:34 - ********************
+2026-03-19 20:25:47,859 - agent - INFO - vector_store.py:94 - [加载知识库]d:\work\code\ai\agent\data\扫地机器人100问.pdf内容已经存在知识库内，跳过
+2026-03-19 20:25:47,860 - agent - INFO - vector_store.py:94 - [加载知识库]d:\work\code\ai\agent\data\扫地机器人100问2.txt内容已经存在知识库内，跳过
+2026-03-19 20:25:47,860 - agent - INFO - vector_store.py:94 - [加载知识库]d:\work\code\ai\agent\data\扫拖一体机器人100问.txt内容已经存在知识库内，跳过
+2026-03-19 20:25:47,861 - agent - INFO - vector_store.py:94 - [加载知识库]d:\work\code\ai\agent\data\故障排除.txt内容已经存在知识库内，跳过
+2026-03-19 20:25:47,861 - agent - INFO - vector_store.py:94 - [加载知识库]d:\work\code\ai\agent\data\维护保养.txt内容已经存在知识库内，跳过
+2026-03-19 20:25:47,862 - agent - INFO - vector_store.py:94 - [加载知识库]d:\work\code\ai\agent\data\选购指南.txt内容已经存在知识库内，跳过
+2026-03-19 20:25:47,880 - agent - INFO - middleware.py:59 - --------------------
+2026-03-19 20:25:47,881 - agent - INFO - middleware.py:60 - [本次聊天信息]
+2026-03-19 20:25:47,881 - agent - INFO - middleware.py:62 - human: 我需要怎么使用扫地机器人
+2026-03-19 20:25:47,881 - agent - INFO - middleware.py:63 - --------------------
+2026-03-19 20:25:50,265 - agent - INFO - middleware.py:32 - ********************
+2026-03-19 20:25:50,266 - agent - INFO - middleware.py:33 - [调用工具]rag_summarize
+2026-03-19 20:25:50,266 - agent - INFO - middleware.py:34 - ********************
+2026-03-19 20:26:01,553 - agent - INFO - middleware.py:59 - --------------------
+2026-03-19 20:26:01,553 - agent - INFO - middleware.py:60 - [本次聊天信息]
+2026-03-19 20:26:01,553 - agent - INFO - middleware.py:62 - human: 我需要怎么使用扫地机器人
+2026-03-19 20:26:01,553 - agent - INFO - middleware.py:62 - ai: 
+2026-03-19 20:26:01,553 - agent - INFO - middleware.py:62 - tool: 扫地机器人使用方法包括：根据家庭场景选择合适模式，如宠物家庭开启“宠物模式”并更换防缠绕主刷和高密度滤网；大户型采用“分区清扫”并设置“断点续扫”；木地板或瓷砖地面拖地时调小水箱出水量，使用干拖或低速拖地，避免积水；有儿童家庭应设置禁区、防止碰撞玩具，并将机器人置于儿童接触不到处充电；小户型可开启“一键清扫”或“迷你清扫”模式，并设置定时清扫；清理宠物砂时使用大吸力模式，避免大颗粒卡入滚刷，并及时清理尘盒。
+2026-03-19 20:26:01,553 - agent - INFO - middleware.py:63 - --------------------
